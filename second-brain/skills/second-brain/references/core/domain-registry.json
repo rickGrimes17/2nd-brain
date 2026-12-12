@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "default": "generic",
+  "domains": [
+    {
+      "id": "scriptwriting",
+      "version": "1.0.0",
+      "status": "pilot_unvalidated",
+      "routes": [
+        "Gemini documentary script",
+        "Quiet Wealth",
+        "The Usual Expense",
+        "section-by-section editorial review"
+      ],
+      "workflow": "domains/scriptwriting/workflow.md",
+      "knowledge": [
+        "domains/scriptwriting/judgment.md",
+        "domains/scriptwriting/decisions.md",
+        "domains/scriptwriting/editorial-reference.md",
+        "domains/scriptwriting/experiences.jsonl"
+      ],
+      "evaluation": "evaluation/protocol.md",
+      "requires": [
+        "complete draft",
+        "supporting research or explicit missing-evidence label"
+      ],
+      "outputs": [
+        "complete script",
+        "review status",
+        "run record"
+      ],
+      "required_evidence": [
+        "H01",
+        "H06",
+        "H07"
+      ]
+    }
+  ],
+  "reserved_future_domains": [
+    "video review",
+    "product evaluation",
+    "marketing",
+    "engineering",
+    "business strategy"
+  ]
+}

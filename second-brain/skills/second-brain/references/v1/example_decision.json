@@ -1,0 +1,10 @@
+{
+  "objective":"Illustrative: produce engaging original finance documentaries efficiently",
+  "decision":"Explore code-based animation alongside alternatives",
+  "rationale":"Potential control and repeatability; not yet evidence of audience benefit",
+  "alternatives":["Generative video", "Hybrid production"],
+  "assumptions":["Code is controllable and cost-effective"],
+  "uncertainty":["Audience preferences", "Comparative cost and quality"],
+  "reconsideration_triggers":["Demonstrably better workflow", "Significant cost or quality shift"],
+  "source":"Illustrative fixture, not a real decision"
+}

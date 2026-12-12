@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "second-brain",
+  "version": "1.2.0",
+  "description": "General-purpose evidence-grounded judgment, controlled learning and domain-specific review workflows. First domain: documentary script editing.",
+  "author": {
+    "name": "Personal workspace"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Second Brain",
+        "shortDescription": "Evolving judgment system",
+        "longDescription": "A modular private judgment framework with evidence, independent-review protocols, bounded editing, learning proposals and domain-specific evaluations. Scriptwriting is the first specialization; isolated execution depends on the host.",
+        "developerName": "Personal workspace",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Use Second Brain to edit this script section by section, review it, and record what we learn.",
+        "logo": "./assets/brain.svg",
+        "composerIcon": "./assets/brain.svg"
+      }
+    }
+  }
+}

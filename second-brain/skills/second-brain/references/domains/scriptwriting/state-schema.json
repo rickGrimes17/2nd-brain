@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "required": [
+    "run_id",
+    "source_hash",
+    "premise",
+    "audience",
+    "opening_promise",
+    "timeline",
+    "facts",
+    "sections",
+    "open_loops",
+    "payoff",
+    "execution_mode"
+  ],
+  "section_fields": [
+    "id",
+    "purpose",
+    "original_text",
+    "accepted_text",
+    "version",
+    "status",
+    "material_issues",
+    "depends_on",
+    "attempts"
+  ],
+  "facts_fields": [
+    "claim",
+    "value",
+    "units",
+    "source",
+    "assumptions",
+    "verification_status"
+  ],
+  "statuses": [
+    "planned",
+    "reviewed_candidate",
+    "blocked",
+    "accepted_for_assembly"
+  ],
+  "execution_modes": [
+    "isolated_verified",
+    "single_context",
+    "manual_separate_unverified"
+  ],
+  "notes": "Working state, not permanent preferences. Keep full original and exact accepted texts; source hashes when possible. Reopen only material dependencies; final assemble exact versions."
+}

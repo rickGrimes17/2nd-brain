@@ -1,0 +1,11 @@
+# Research-informed architectural decisions — 2026-12-12
+- OpenAI, Orchestration and handoffs https://developers.openai.com/api/docs/guides/agents/orchestration : central manager retains ownership and bounded specialists; router and domain contract rather than unrestricted handoffs.
+- Anthropic, Building effective agents https://www.anthropic.com/research/building-effective-agents : start simple; prompt chaining, routing, evaluator-optimizer; sequential section editing with bounded reviewer loop.
+- Anthropic, Effective context engineering https://www.anthropic.com/research/effective-context-engineering-for-ai-agents and Agent Skills https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills : progressive disclosure and just-in-time retrieval; domain files loaded conditionally.
+- Anthropic, Multi-agent research system https://www.anthropic.com/research/multi-agent-research-system : orchestrator-worker pattern with context isolation, caution for tasks with dependencies; no parallel independent section rewrites.
+- CoALA https://arxiv.org/abs/2309.02427 : modular working, episodic, semantic and procedural memory; use separate state, evidence, profiles, workflow.
+- Why Do Multi-Agent LLM Systems Fail? https://arxiv.org/abs/2503.13657 : system specification, misalignment, verification and termination failures; role contracts, state, explicit stop conditions and independent checks.
+- Anthropic, Demystifying evals https://www.anthropic.com/research/demystifying-evals-for-ai-agents : outcomes and traces, diverse graders, evaluate against simple baselines; separate mechanics from quality.
+These support patterns, not proof this implementation works. Skills-only deployment deliberately avoids claiming an agent runtime; runtime is an adapter, not the core. Research did not establish a reliable way to reproduce personal judgment without held-out validation.
+
+V1.2 candidate adds bounded active memory and checkpoint/reload policy. See Anthropic Claude Code memory docs https://code.claude.com/docs/en/memory and context engineering article above; compare external authoritative instructions, compact memory indexes, and task notes. Compaction is lossy; do not claim perfect recall. Local tests validate only deterministic retrieval and checkpoint mechanics, not host compaction or model behavior.

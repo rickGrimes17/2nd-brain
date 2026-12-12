@@ -1,0 +1,14 @@
+test_arms (test_brain.TestBrain.test_arms) ... ok
+test_benchmark (test_brain.TestBrain.test_benchmark) ... ok
+test_challenger_blind (test_brain.TestBrain.test_challenger_blind) ... ok
+test_governor (test_brain.TestBrain.test_governor) ... ok
+test_invalid_critique (test_brain.TestBrain.test_invalid_critique) ... ok
+test_invalid_review (test_brain.TestBrain.test_invalid_review) ... ok
+test_no_memory_in_explorer (test_brain.TestBrain.test_no_memory_in_explorer) ... ok
+test_retrieve (test_brain.TestBrain.test_retrieve) ... ok
+test_seed (test_brain.TestBrain.test_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.012s
+
+OK

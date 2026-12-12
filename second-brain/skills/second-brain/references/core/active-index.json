@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "purpose": "Bounded pointers; not a duplicate of active policies or a growing record catalog",
+  "always": [
+    "core/operating-contract.md",
+    "core/domain-registry.json",
+    "core/context.md",
+    "core/memory-policy.md",
+    "v1/data/profile.json"
+  ],
+  "retrieve_from": [
+    "v1/data/evidence.jsonl",
+    "core/experience-ledger.jsonl",
+    "domains/<routed-domain>/experiences.jsonl"
+  ],
+  "qualifier_groups": [
+    [
+      "E10",
+      "E11"
+    ]
+  ],
+  "cross_domain_seed": [
+    "E01",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15"
+  ],
+  "domain_resolution": "core/domain-registry.json",
+  "budgets_utf8_bytes": {
+    "active_index_profile": 9000,
+    "domain_policies": 16000,
+    "experience_packet": 12000,
+    "checkpoint_metadata": 8000,
+    "core_instructions": 16000
+  },
+  "archive_policy": "Do not add individual event IDs to the active index; use scoped records and retrieval. Seed qualifier groups are stable. New record-specific exceptions use qualifier_ids in records. Keep only a small set of required calibration IDs in each domain registry entry."
+}
